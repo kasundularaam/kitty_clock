@@ -1,0 +1,24 @@
+/* Kitty Clock: white flip digits straight on the wallpaper. Sizes and
+   positions are set from extension.js; colours and weights live here. */
+
+/* Flaps hide the digits behind them while they flip. Keep this the same
+   colour as the wallpaper behind the clock (black for the cat wallpaper). */
+.kitty-clock-flap {
+    background-color: #000;
+}
+
+.kitty-clock-digits {
+    font-weight: 700;
+    font-feature-settings: "tnum"; /* fixed-width digits */
+    color: #f2f2f2;
+}
+
+.kitty-clock-period {
+    font-weight: 700;
+    color: #f2f2f2;
+}
+
+.kitty-clock-date {
+    font-weight: 500;
+    color: rgba(242, 242, 242, 0.7);
+}

@@ -1,0 +1,8 @@
+{
+  "uuid": "kitty-clock@local",
+  "name": "Kitty Clock",
+  "description": "A minimalist live clock drawn on the desktop wallpaper layer, behind all windows and desktop icons.",
+  "shell-version": [
+    "50"
+  ]
+}
